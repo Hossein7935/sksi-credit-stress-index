@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-11",
-  "score": 20.31,
+  "date": "2026-12-18",
+  "score": 19.62,
   "regime": "normal",
   "quorum": false,
-  "raw": -0.350685,
+  "raw": -0.391735,
   "components": {
     "hy": {
       "name": "High-Yield-OAS",
-      "value": 3.8,
-      "z": -0.41,
+      "value": 3.65,
+      "z": -0.476,
       "state": "normal"
     },
     "ig": {
       "name": "Investment-Grade-OAS",
-      "value": 0.99,
-      "z": -0.202,
+      "value": 0.97,
+      "z": -0.256,
       "state": "normal"
     },
     "def": {
@@ -25,8 +25,8 @@
     },
     "nfci": {
       "name": "NFCI",
-      "value": -0.433,
-      "z": 0.63,
+      "value": -0.438,
+      "z": 0.605,
       "state": "normal"
     }
   },
